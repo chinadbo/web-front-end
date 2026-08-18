@@ -24,5 +24,7 @@ go and get it
 
 [5.JavaScript正则表达式备忘单](https://github.com/chinadbo/web-front-end/issues/11)
 
+[6.JavaScript中call、apply、bind的实现](https://github.com/chinadbo/web-front-end/blob/master/js-call-apply-bind.js)
+
 ## HTTP
 [1.网络是怎样连接的（1）](https://github.com/chinadbo/web-front-end/issues/8)
